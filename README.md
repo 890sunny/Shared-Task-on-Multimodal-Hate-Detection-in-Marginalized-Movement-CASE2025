@@ -1,0 +1,1 @@
+# Shared-Task-on-Multimodal-Hate-Detection-in-Marginalized-Movement-CASE2025
